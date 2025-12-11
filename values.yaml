@@ -1,0 +1,8 @@
+nginx:
+  image:
+    tag: latest
+  service:
+    type: ClusterIP
+    ports:
+      http: 80
+  replicaCount: 1
